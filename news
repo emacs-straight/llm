@@ -6,6 +6,7 @@
   • Add Gemini 4 Carbon, Hydrogen, and Neon, and set Hydrogen to be the
     default model
   • Fix reasoning specification with a range of Gemini models
+  • Add Qwen 4
 
 
 [Tekki] <https://github.com/Tekki>
