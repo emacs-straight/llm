@@ -1,8 +1,14 @@
-1 Version 0.34.3
+1 Version 0.35.0
 ════════════════
 
+  • Add Open AI Responses API compatibility
+  • Add Open AI Responses API audio handling
+  • Added Open AI GPT 6.3 Astra
   • Make the GitHub Models provider obsolete, since GitHub retired
-    GitHub Models
+    GitHub Models, by [Jed].
+
+
+[Jed] <https://github.com/jedace07>
 
 
 2 Version 0.34.2
@@ -163,9 +169,6 @@
     Medium 3.5, XiaoMi 2.5, and Deepseek V4.
   • Improved support for Open AI streaming for tool calls, by [Renato
     Ferreira].
-  • Add reasoning controls to DeepSeek and OpenAI
-  • Fix reasoning for Claude Opus 4.7 and Chat GPT.
-  • Changed default Claude model to 4.6 Sonnet
   …  …
 
 
