@@ -6,6 +6,7 @@
   • Added Open AI GPT 6.3 Astra
   • Make the GitHub Models provider obsolete, since GitHub retired
     GitHub Models, by [Jed].
+  • Upgrade default Gemini decision model to Decision 2
 
 
 [Jed] <https://github.com/jedace07>
